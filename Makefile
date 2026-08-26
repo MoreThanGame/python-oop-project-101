@@ -6,13 +6,13 @@ update:
 	uv sync
 
 run:
-	uv run hexlet-python-package
+	uv run hexlet-code
 
 test:
 	uv run pytest
 
 test-coverage:
-	uv run pytest --cov=hexlet_python_package --cov-report term --cov-report xml
+	uv run pytest --cov=hexlet-code --cov-report term --cov-report xml
 
 lint:
 	uv run ruff check

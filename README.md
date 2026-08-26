@@ -23,7 +23,7 @@ make install
 ### Examples
 
 ```bash
-uv run hexlet-python-package 5
+uv run hexlet-code 5
 
 2.5
 ```
